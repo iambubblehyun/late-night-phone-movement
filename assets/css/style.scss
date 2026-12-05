@@ -1,0 +1,54 @@
+---
+---
+@import "{{ site.theme }}";
+
+body {
+  background: #faf9fc;
+  color: #272535;
+}
+
+.page-header {
+  background: linear-gradient(125deg, #191936, #35305a);
+  padding: clamp(2.5rem, 7vw, 5rem) 1.5rem;
+}
+
+.project-name {
+  font-size: clamp(1.9rem, 5vw, 3.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+.project-tagline {
+  color: #e0dbef;
+  opacity: 1;
+}
+
+.main-content {
+  max-width: 64rem;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  line-height: 1.7;
+}
+
+.main-content h2 {
+  color: #30294c;
+  margin-top: 2.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #ded9ea;
+}
+
+.main-content h3,
+.main-content a {
+  color: #584875;
+}
+
+.main-content table th {
+  background: #efebf5;
+}
+
+.main-content iframe {
+  display: block;
+  width: 100%;
+  background: white;
+  border: 1px solid #ded9ea;
+  border-radius: 10px;
+}
