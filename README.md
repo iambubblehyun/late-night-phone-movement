@@ -1,5 +1,17 @@
 # Late-Night Phone Movement and Sleep Labels
 
+<nav class="report-index" aria-label="Report sections">
+  <strong>On this page</strong>
+  <a href="#introduction">Introduction</a>
+  <a href="#data-cleaning-and-exploratory-data-analysis">Data Cleaning &amp; EDA</a>
+  <a href="#assessment-of-missingness">Assessment of Missingness</a>
+  <a href="#hypothesis-testing">Hypothesis Testing</a>
+  <a href="#framing-a-prediction-problem">Framing a Prediction Problem</a>
+  <a href="#baseline-model">Baseline Model</a>
+  <a href="#final-model">Final Model</a>
+  <a href="#fairness-analysis">Fairness Analysis</a>
+</nav>
+
 **Yuqian Cao**
 
 ## Introduction

@@ -52,3 +52,50 @@ body {
   border: 1px solid #ded9ea;
   border-radius: 10px;
 }
+
+.report-index {
+  margin-bottom: 1.75rem;
+  padding: 0.85rem 1rem;
+  background: #efebf5;
+  border: 1px solid #ded9ea;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.report-index strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #30294c;
+}
+
+.main-content .report-index a {
+  display: block;
+  padding: 0.3rem 0.45rem;
+  border-radius: 5px;
+  color: #584875;
+}
+
+.main-content .report-index a:hover,
+.main-content .report-index a:focus-visible {
+  background: #e0dbef;
+  text-decoration: underline;
+}
+
+.main-content h2 {
+  scroll-margin-top: 1rem;
+}
+
+@media (min-width: 75rem) {
+  .main-content {
+    max-width: 82rem;
+    padding-left: 16rem;
+  }
+
+  .report-index {
+    position: sticky;
+    top: 1.25rem;
+    float: left;
+    width: 12.5rem;
+    margin-left: -14rem;
+  }
+}
